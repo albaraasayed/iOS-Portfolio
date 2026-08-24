@@ -37,7 +37,7 @@ No ownership, performance, revenue, release, download, rating, or conversion cla
 - Supplied Stylish Shopify commerce composition showing discovery, product detail, cart, and checkout
 - SportsApp repository screenshots
 - Supplied CV at `public/Albaraa-Alsayed-iOS-Developer-CV.pdf`
-- `public/images/albaraa-portrait.jpg` — supplied professional portrait used in the About section.
+- `public/images/albaraa-about-background.jpg` — supplied black-and-white portrait used as the About-section background with a contrast overlay.
 - `public/images/swift-certified-user-badge.png` — supplied certification badge
 - `public/images/swift-certificate-preview.jpg` — rendered certificate preview
 - `public/Albaraa-Alsayed-App-Development-with-Swift-Certificate.pdf` — supplied certificate PDF
