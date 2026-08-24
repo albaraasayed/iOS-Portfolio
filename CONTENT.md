@@ -36,7 +36,7 @@ No ownership, performance, revenue, release, download, rating, or conversion cla
 - `public/images/nutriscan-screens.jpg` — supplied NutriScan multi-screen composition used in the hero and featured project case study.
 - `public/images/nutriscan-logo.png` — supplied NutriScan logo.
 - Supplied Stylish Shopify commerce composition showing discovery, product detail, cart, and checkout
-- SportsApp repository screenshots
+- `public/images/sportsapp-onboarding.png` — supplied SportsApp onboarding mockup used in the featured project card.
 - Supplied CV at `public/Albaraa-Alsayed-iOS-Developer-CV.pdf`
 - `public/images/albaraa-about-background.jpg` — supplied black-and-white portrait used as the About-section background with a contrast overlay.
 - `public/images/swift-certified-user-badge.png` — supplied certification badge
