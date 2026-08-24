@@ -77,6 +77,6 @@ html[data-theme='dark'] .hero-about .hero-visual{border-color:rgba(255,255,255,.
 @media(prefers-reduced-motion:reduce){.portrait-blur{animation:none!important}.hero-about .hero-visual:hover img{transform:none!important}}
 
 /* Education identity marks */
-.milestone-card{position:relative}.education-logo{position:absolute;top:30px;right:30px;width:112px;height:52px;padding:7px 9px;border:1px solid rgba(48,48,62,.1);border-radius:12px;background:rgba(255,255,255,.86);box-shadow:0 8px 18px rgba(48,48,62,.08)}.education-logo.iti{width:64px;height:64px;padding:7px}.education-logo img{object-fit:contain}
+.milestone-card{position:relative}.education-logo,.education-logo.iti{position:absolute;top:30px;right:30px;width:112px;height:52px;padding:7px 9px;border:1px solid rgba(48,48,62,.1);border-radius:12px;background:rgba(247,244,241,.9);box-shadow:0 8px 18px rgba(48,48,62,.08)}.education-logo img{object-fit:contain}
 html[data-theme='dark'] .education-logo{border-color:rgba(255,255,255,.14);background:rgba(247,244,241,.92)}
-@media(max-width:640px){.education-logo{top:22px;right:22px;width:96px;height:44px}.education-logo.iti{width:56px;height:56px}}
+@media(max-width:640px){.education-logo,.education-logo.iti{top:22px;right:22px;width:96px;height:44px}}
