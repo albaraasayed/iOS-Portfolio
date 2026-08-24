@@ -34,5 +34,14 @@ yarn-error.log*
 next-env.d.ts
 /dist/
 /.wrangler/
+/.pnpm-store/
 /outputs/
 /work/
+Archive.zip
+
+# AI documentation files
+DESIGN_SYSTEM.md
+PORTFOLIO_FLOW.md
+CONTENT.md
+QA.md
+
