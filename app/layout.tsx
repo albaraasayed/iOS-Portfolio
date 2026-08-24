@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import './globals.css';
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://albaraa-alsayed.openai.site'),
+  metadataBase: new URL('https://albaraa-alsayed.albaraaalsayed4.chatgpt.site'),
   title: 'Albaraa Alsayed — Native iOS Developer',
   description: 'Native iOS developer building thoughtful mobile experiences with Swift, SwiftUI, and UIKit. Open to full-time, remote, and relocation opportunities.',
   alternates: { canonical: '/' },
@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
       <head><script dangerouslySetInnerHTML={{__html:`(()=>{try{const m=localStorage.getItem('portfolio-theme')||'system';const d=m==='system'?matchMedia('(prefers-color-scheme: dark)').matches:m==='dark';document.documentElement.dataset.theme=d?'dark':'light';document.documentElement.dataset.themeMode=m}catch{}})()`}} /></head>
       <body>{children}</body>
     </html>
