@@ -13,6 +13,7 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en">
+      <head><script dangerouslySetInnerHTML={{__html:`(()=>{try{const m=localStorage.getItem('portfolio-theme')||'system';const d=m==='system'?matchMedia('(prefers-color-scheme: dark)').matches:m==='dark';document.documentElement.dataset.theme=d?'dark':'light';document.documentElement.dataset.themeMode=m}catch{}})()`}} /></head>
       <body>{children}</body>
     </html>
   );

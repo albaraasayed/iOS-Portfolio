@@ -25,6 +25,7 @@ No ownership, performance, revenue, release, download, rating, or conversion cla
 
 ## Assets
 
+- `public/albaraa-logo.svg` — supplied personal logo used in the sticky header.
 - Supplied NutriScan composition and logo
 - Supplied Shopify simulator screenshot
 - SportsApp repository screenshots
