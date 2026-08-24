@@ -78,5 +78,6 @@ html[data-theme='dark'] .hero-about .hero-visual{border-color:rgba(255,255,255,.
 
 /* Education identity marks */
 .milestone-card{position:relative}.education-logo,.education-logo.iti{position:absolute;top:30px;right:30px;width:112px;height:52px;padding:7px 9px;border:1px solid rgba(48,48,62,.1);border-radius:12px;background:rgba(247,244,241,.9);box-shadow:0 8px 18px rgba(48,48,62,.08)}.education-logo img{object-fit:contain}
+.education-logo.iti img{top:10px!important;right:10px!important;bottom:10px!important;left:10px!important;width:calc(100% - 20px)!important;height:calc(100% - 20px)!important}
 html[data-theme='dark'] .education-logo{border-color:rgba(255,255,255,.14);background:rgba(247,244,241,.92)}
 @media(max-width:640px){.education-logo,.education-logo.iti{top:22px;right:22px;width:96px;height:44px}}
