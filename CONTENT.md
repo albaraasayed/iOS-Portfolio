@@ -5,6 +5,7 @@
 - Albaraa Alsayed — Native iOS Developer
 - Alexandria, Egypt; open to full-time remote and relocation roles
 - `albaraaalsayed4@gmail.com`
+- `+20 128 450 3080`
 - <https://linkedin.com/in/albaraa-alsayed>
 - <https://github.com/albaraasayed>
 
