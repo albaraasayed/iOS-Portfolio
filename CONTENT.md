@@ -24,6 +24,12 @@ No ownership, performance, revenue, release, download, rating, or conversion cla
 - Freelance iOS app deployment support, June 2026
 - Graphic design work since 2019, including Taqanah, Khaber, and Jeel Academy
 
+## Certification
+
+- App Development with Swift Certified User
+- Apple certification requirements administered through Certiport
+- Issued August 11, 2026; credential `w9Joq-H9F9`; valid five years from issue
+
 ## Assets
 
 - `public/albaraa-logo.svg` — supplied personal logo used in the sticky header.
@@ -32,3 +38,6 @@ No ownership, performance, revenue, release, download, rating, or conversion cla
 - SportsApp repository screenshots
 - Supplied CV at `public/Albaraa-Alsayed-iOS-Developer-CV.pdf`
 - `public/images/albaraa-portrait.jpg` — supplied professional portrait used in the About section.
+- `public/images/swift-certified-user-badge.png` — supplied certification badge
+- `public/images/swift-certificate-preview.jpg` — rendered certificate preview
+- `public/Albaraa-Alsayed-App-Development-with-Swift-Certificate.pdf` — supplied certificate PDF
