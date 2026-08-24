@@ -29,4 +29,4 @@ No ownership, performance, revenue, release, download, rating, or conversion cla
 - Supplied Shopify simulator screenshot
 - SportsApp repository screenshots
 - Supplied CV at `public/Albaraa-Alsayed-iOS-Developer-CV.pdf`
-- No safe professional portrait was available; a typographic treatment is used intentionally.
+- `public/images/albaraa-portrait.jpg` — supplied professional portrait used in the About section.
