@@ -33,7 +33,8 @@ No ownership, performance, revenue, release, download, rating, or conversion cla
 ## Assets
 
 - `public/albaraa-logo.svg` — supplied personal logo used in the sticky header.
-- Supplied NutriScan composition and logo
+- `public/images/nutriscan-screens.jpg` — supplied NutriScan multi-screen composition used in the hero and featured project case study.
+- `public/images/nutriscan-logo.png` — supplied NutriScan logo.
 - Supplied Stylish Shopify commerce composition showing discovery, product detail, cart, and checkout
 - SportsApp repository screenshots
 - Supplied CV at `public/Albaraa-Alsayed-iOS-Developer-CV.pdf`
