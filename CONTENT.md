@@ -28,7 +28,7 @@ No ownership, performance, revenue, release, download, rating, or conversion cla
 
 - `public/albaraa-logo.svg` — supplied personal logo used in the sticky header.
 - Supplied NutriScan composition and logo
-- Supplied Shopify simulator screenshot
+- Supplied Stylish Shopify commerce composition showing discovery, product detail, cart, and checkout
 - SportsApp repository screenshots
 - Supplied CV at `public/Albaraa-Alsayed-iOS-Developer-CV.pdf`
 - `public/images/albaraa-portrait.jpg` — supplied professional portrait used in the About section.
